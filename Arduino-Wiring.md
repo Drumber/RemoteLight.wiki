@@ -1,3 +1,10 @@
+## Table of contents
+* [Introduction](#Introduction)
+* [PWM strips](#pwm-strips---single-data-pin)
+  * [Wiring](#wiring)
+* [SPI strips](#spi-strips---2-data-pins)
+  * [Wiring](#wiring-1)
+
 ## Introduction
 This guide covers the wiring of PWM (3-pin like WS2812) and SPI (4-pin like WS2801) LED strips to an Arduino based board.  
 The guide is demonstrated using an Arduino UNO, WS2812B strip and Apa102 strip. But any other Arduino board (Arduino Mega, Micro etc.) and any other addressable RGB LED strip can be used.
