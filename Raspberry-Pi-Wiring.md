@@ -44,3 +44,5 @@ The data pin (Si / DI) connects to pin 19 (GPIO 10) on the Raspberry Pi, and the
 | Pin 19 (GPIO 10) | Data (SI/DI)   |              |
 | Pin 23 (GPIO 11) | Clock (CK/CLK) |              |
 |                  | +5V/12V        | (+)          |
+
+#### &#x27A5; Next guide: [Power Supply](https://github.com/Drumber/RemoteLight/wiki/Power-Supply)

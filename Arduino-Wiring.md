@@ -40,3 +40,5 @@ The data pin (Si / DI) connects to pin 11 on the Arduino, and the clock pin (CK 
 | Pin 11  | Data (SI/DI)   |              |
 | Pin 13  | Clock (CK/CLK) |              |
 |         | +5V/12V        | (+)          |
+
+#### &#x27A5; Next guide: [Power Supply](https://github.com/Drumber/RemoteLight/wiki/Power-Supply)
