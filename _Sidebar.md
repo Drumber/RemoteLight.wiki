@@ -1,20 +1,20 @@
-* [Home](Home)
-* [FAQ](Frequently-Asked-Questions)
-* [Setup](Setup)
-  * [Arduino Wiring](Arduino-Wiring)
-  * [Raspberry Pi Wiring](Raspberry-Pi-Wiring)
-  * [Power Supply](Power-Supply)
-  * [Arduino Software](Arduino-Software)
-  * [Raspberry Pi Software](Raspberry-Pi-Software)
-  * [Install RemoteLight](Install-RemoteLight)
-  * [Update RemoteLight](Update-RemoteLight)
-* [Usage](Usage)
-  * [Manage Outputs](Manage-Outputs)
-  * [UI Overview](UI-Overview)
-  * [Settings](Settings)
-  * [Setup MusicSync](Setup-MusicSync)
-  * [Scripts & Plugins](Scripts-and-Plugins)
-* [Lua Scripts](Lua-Scripts)
-  * [Create Lua Animation](Create-Lua-Animation)
-* [Plugins](Plugins)
-  * [Create Plugin](Create-Plugin)
+* [[Home]]
+* [[FAQ]]
+* [[Setup]]
+  * [[Arduino Wiring]]
+  * [[Raspberry Pi Wiring]]
+  * [[Power Supply]]
+  * [[Arduino Software]]
+  * [[Raspberry Pi Software]]
+  * [[Install RemoteLight]]
+  * [[Update RemoteLight]]
+* [[Usage]]
+  * [[Manage Outputs]]
+  * [[UI Overview]]
+  * [[Settings]]
+  * [[Setup MusicSync]]
+  * [[Scripts & Plugins]]
+* [[Lua Scripts]]
+  * [[Create Lua Animation]]
+* [[Plugins]]
+  * [[Create Plugin]]
