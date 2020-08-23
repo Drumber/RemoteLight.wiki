@@ -9,11 +9,11 @@ This guide will only give you a short overview about how to find the right power
 ## How many watts?
 The size of the power supply unit depends on the number of LEDs. A single LED consumes a maximum of 60mA at full brightness white. This results in the following formula:  
 
-__0.06 (A) * number of LEDs = maximum current (A)__  
+`0.06 (A) * number of LEDs = maximum current (A)`
 
 To get the Watt number, the **maximum current (A)** must be multiplied by the **voltage (V)**.  
 
-For 5V LED strips: __5 (V) * maximum current (A) = required Watt (W)__  
-For 12V LED strips: __12 (V) * maximum current (A) = required Watt (W)__
+For 5V LED strips: `5 (V) * maximum current (A) = required Watt (W)`  
+For 12V LED strips: `12 (V) * maximum current (A) = required Watt (W)`
 
 However, these values only apply if all LEDs are showing white at full brightness. If you only want to play animations where not all LEDs are on all the time or different colors are displayed, you can use a slightly smaller power supply.
