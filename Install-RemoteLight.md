@@ -1,6 +1,8 @@
 ## Table of contents
 * [Introduction](#introduction)
 * [Check if Java is installed](#how-do-i-know-if-java-is-installed)
+* [Installing Java](#installing-java)
+* [Download RemoteLight](#download-remotelight)
 
 ## Introduction
 RemoteLight is a Java program, so Java must be installed on the computer. At least **Java 8** is required to run RemoteLight.
