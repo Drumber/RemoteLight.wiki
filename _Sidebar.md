@@ -10,6 +10,7 @@
   * [[Update RemoteLight]]
 * [[Usage]]
   * [[Manage Outputs]]
+    * [[MultiOutput]]
   * [[UI Overview]]
   * [[Settings]]
   * [[Setup MusicSync]]
