@@ -11,6 +11,7 @@
 * [[Usage]]
   * [[Manage Outputs]]
     * [[MultiOutput]]
+    * [[Chain]]
   * [[UI Overview]]
   * [[Settings]]
   * [[Setup MusicSync]]
