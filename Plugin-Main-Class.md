@@ -1,3 +1,9 @@
+## Table of contents
+* [Create Plugin Main Class](#create-plugin-main-class)
+* [Plugin Entry Point](#your-plugins-entry-point)
+* [Access Program Features](#access-program-features)
+* [Plugin Shutdown](#plugin-shutdown)
+
 ## Create Plugin Main Class
 Create a Java class with a name you want. The improtant thing is that your main class must **extend from the `PLugin` class**.
 ```java
@@ -110,3 +116,5 @@ public class PluginMain extends Plugin {
     }
 }
 ```
+
+### &#x27A5; Next: [Export Plugin](https://github.com/Drumber/RemoteLight/wiki/Export-Plugin)
