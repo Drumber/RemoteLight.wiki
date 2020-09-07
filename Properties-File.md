@@ -53,3 +53,5 @@ maxVersion=v0.99.1
 
 #### Maven file structure
 ![maven project file structure](images/plugins/maven-properties-project-structure.png)
+
+### &#x27A5; Next: [Plugin Main Class](https://github.com/Drumber/RemoteLight/wiki/Plugin-Main-Class)

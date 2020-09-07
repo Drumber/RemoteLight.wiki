@@ -21,3 +21,4 @@
 * [[Plugins]]
   * [[Create Plugin]]
   * [[Properties File]]
+  * [[Plugin Main Class]]
