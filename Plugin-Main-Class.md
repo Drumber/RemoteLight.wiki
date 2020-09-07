@@ -63,7 +63,7 @@ public class PluginMain extends Plugin {
     @Override
     public void onEnable() {
         PluginInterface plInterface = getInterface();
-        // show notification
+        // create notification
         Notification notification = new Notification(NotificationType.NOTIFICATION, "MyPlugin Startup", "Welcome! MyPlugin was successfully enabled.");
         // submit notification
         plInterface.getNotificationManager().addNotification(notification);
@@ -89,7 +89,7 @@ public class PluginMain extends Plugin {
     @Override
     public void onEnable() {
         PluginInterface plInterface = getInterface();
-        // show notification
+        // create notification
         Notification notification = new Notification(NotificationType.NOTIFICATION, "MyPlugin Startup", "Welcome! MyPlugin was successfully enabled.");
         // submit notification
         plInterface.getNotificationManager().addNotification(notification);
