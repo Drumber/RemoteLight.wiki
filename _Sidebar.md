@@ -20,3 +20,4 @@
   * [[Create Lua Animation]]
 * [[Plugins]]
   * [[Create Plugin]]
+  * [[Properties File]]
